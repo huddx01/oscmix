@@ -1,4 +1,4 @@
-[![Build and Release](https://github.com/huddx01/oscmix/actions/workflows/build.yml/badge.svg?branch=dev)](https://github.com/huddx01/oscmix/actions/workflows/build.yml)
+
 
 Hi, you have reached my dev branch which is a fork of https://github.com/michaelforney/oscmix.
 
@@ -33,20 +33,18 @@ implemented in oscmix.
 
 ## Web UI
 
-Latest version: [v2.0.17 (pre-release)](https://github.com/huddx01/oscmix/releases/tag/v2.0.17)
+Latest version: [v2.0.19 (pre-release)](https://github.com/huddx01/oscmix/releases)
 
 Try here: https://huddx01.github.io/oscmix/
 
-Download here: 
-https://github.com/huddx01/oscmix/releases
 
 Read here: https://github.com/huddx01/oscmix/wiki/OscMix-server-concept
 
 <img width="1261" height="874" alt="dev_v2" src="https://github.com/huddx01/oscmix/wiki/img/v2/v2_preview-darwin.png" />
 
-### Coming in next release 
 
-Full ARC support…
+
+Latest release includes full ARC support.
 
 <img width="1880" height="1136" alt="image" src="https://github.com/user-attachments/assets/6097dbc1-93e9-4509-93ee-1471f174de54" />
 
