@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Martin Augustyniak
+# SPDX-License-Identifier: GPL-3.0-only
 # As a condition of accessing this website, you agree to abide by the following content signals:
 #
 # (a)  If a content-signal = yes, you may collect content for the corresponding use.

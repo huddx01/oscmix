@@ -1,7 +1,7 @@
 /*
  * OscMix Web
  * Copyright (C) 2026 Martin Augustyniak
- * SPDX-License-Identifier: GPL-3.0-or-later
+ * SPDX-License-Identifier: GPL-3.0-only
  * https://www.gnu.org/licenses/gpl-3.0.html
  */
 import{Lcd,OVERLAY,W}from"./lcd.js";import{Apu}from"./apu.js";import{Blocks,NAME}from"./blocks.js";const OFF_KEY="oscmix-static.rmeboy",PROJECT="https://github.com/huddx01/oscmix",ISSUES=`${PROJECT}/issues`,FRAME=1e3/59.73,LINE=10,BOOT=["BOOTING...","LOADING BIOS... OK","8BIT CPU... OK","8KB RAM... OK","8KB VIDEO... OK","SOUND... OK","SYSTEM READY.","","RME BOY:~"],READY=BOOT.indexOf("SYSTEM READY."),HYDRATE_MAX=3600,PICTURE=new URL("rmeboy.webp",import.meta.url).href,PW=1116,PH=1770,AREA={lcd:[283,256,558,502],dpad:[127,1083,248,248],up:[209,1083,83,90],down:[209,1240,83,90],left:[127,1165,90,83],right:[284,1165,90,83],b:[707,1160,125,125],a:[881,1080,125,125],select:[343,1430,135,45],start:[525,1432,135,45],power:[150,20,180,85],wheel:[0,490,45,95],led:[186,449,18,18]},KEYS={ArrowLeft:"left",ArrowRight:"right",ArrowUp:"up",ArrowDown:"down",KeyX:"a",KeyZ:"b",Enter:"start",Space:"start",Backspace:"select",ShiftLeft:"select",ShiftRight:"select"},css=`
